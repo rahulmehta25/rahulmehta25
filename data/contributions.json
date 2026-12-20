@@ -1,13 +1,13 @@
 {
   "username": "rahulmehta25",
-  "generated_at": "2026-12-19T12:25:12Z",
+  "generated_at": "2026-12-20T12:31:18Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 18765,
-  "active_days": 311,
-  "avg_per_active_day": 60.3,
+  "total_contributions": 18762,
+  "active_days": 305,
+  "avg_per_active_day": 61.5,
   "current_streak": {
     "length": 215,
     "start": "2026-05-19",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 14
+      "total": 7
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 1363
+      "total": 1367
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 2
-    },
-    {
-      "date": "2025-12-17",
-      "count": 1
-    },
-    {
-      "date": "2025-12-18",
-      "count": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 1
-    },
-    {
-      "date": "2025-12-20",
-      "count": 1
-    },
     {
       "date": "2025-12-21",
       "count": 0
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-12-19",
-      "count": 13
+      "count": 17
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
     }
   ]
 }
